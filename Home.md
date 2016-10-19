@@ -25,3 +25,8 @@ emacsで，haskell-modeを使えるようにする方法　
 5. 勝手にインストールされる．
 6. haskell-modeが使えるようになる（はず）．
 
+2016年10月2日
+
+haskell版chip8エミュレータで，PONGを実行している画面です．本日初めて，glossを使ってみました．概念を理解するまでに時間を要しました．現時点では，vramの内容を表示しているだけです．来週は，vramが変更されたら，表示も更新します．
+
+![](https://pbs.twimg.com/media/CtvyyNDUsAA_uVP.jpg:large)
