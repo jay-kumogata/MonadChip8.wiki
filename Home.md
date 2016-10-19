@@ -30,3 +30,27 @@ emacsで，haskell-modeを使えるようにする方法　
 haskell版chip8エミュレータで，PONGを実行している画面です．本日初めて，glossを使ってみました．概念を理解するまでに時間を要しました．現時点では，vramの内容を表示しているだけです．来週は，vramが変更されたら，表示も更新します．
 
 ![](https://pbs.twimg.com/media/CtvyyNDUsAA_uVP.jpg:large)
+
+こちらは，ghci上で動作している画面です．vramの内容を，asciiアートで表示していたのですが，本日，glossで画面実装してみました．
+
+![](https://pbs.twimg.com/media/Ctv0LmuUAAE9Bh6.jpg)
+
+夜にも気になって，glossを調べていると，http://Graphics.Gloss.Interface.IO.Game .playIOという関数を発見．これまでのモジュールとのグルーロジックを記述すると，見事に画面が表示されました．キーイベントは未実装なので，それは来週やります．
+
+2016年10月8日
+
+haskell版chip-8エミュレータですが，キーイベント処理を実装です．glossを使えば，簡単にできます．これでPONGのパドルが動くようになったので，ほぼ完成です．あとはサウンドだけど，glossにサウンド処理あったかな．ソースは希望があれば公開します．
+
+![](https://pbs.twimg.com/media/CuNWSgPWIAMENu7.jpg)
+
+2016年10月12日
+
+今日は早めに帰宅できました．haskell版chip8エミュレータに，別のROMイメージを食わせてみたら，結構動きました．これは，VBRIXというブロック崩しのようなゲームです．実は，結構面白いゲームです．
+
+![](https://pbs.twimg.com/media/CukBTrQVIAEDuaj.jpg)
+
+2016年10月15日
+
+haskell版chip8エミュレータのソース(https://github.com/jay-kumogata/MonadChip8 …)を公開しました．ライブラリとして，gloss(http://gloss.ouroborus.net/ )が必要です．'With cabal'でインストールして下さい．そして，コンパイル($ ghc MonadChip8.hs)して，実行($ MonadChip8 PONG)します．著作権フリーのROM(http://www.zophar.net/pdroms/chip8/chip-8-games-pack.html …)を利用下さい．現行法では，違法コンテンツを落とすだけで犯罪になりますので，ご注意下さい.
+
+[EOF]
