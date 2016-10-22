@@ -35,7 +35,7 @@ haskell版chip8エミュレータで，PONGを実行している画面です．�
 
 ![](https://pbs.twimg.com/media/Ctv0LmuUAAE9Bh6.jpg)
 
-夜にも気になって，glossを調べていると，http://Graphics.Gloss.Interface.IO.Game .playIOという関数を発見．これまでのモジュールとのグルーロジックを記述すると，見事に画面が表示されました．キーイベントは未実装なので，それは来週やります．
+夜にも気になって，glossを調べていると，http://Graphics.Gloss.Interface.IO.Game.playIOという関数を発見．これまでのモジュールとのグルーロジックを記述すると，見事に画面が表示されました．キーイベントは未実装なので，それは来週やります．
 
 2016年10月8日
 
