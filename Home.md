@@ -58,43 +58,61 @@ emacsで，haskell-modeを使えるようにする方法　
 
 先週は朝1時間ぐらいを使って，0xFxxxの命令を実装していきました．
 drawspriteを超えてしまえば，あとはなだらかな下り坂なのが，chip8エミュレータ作成です．
-2タイマー（delay, sound）も実装し，CPUの上位にSystemというモジュールを作り，全体を制御することにした．
-1/60秒で，VSYNCという仮定で，タイマーをカウントダウンしていくようにした．
-少しコーディングした内容が間違っていたが，それも直して，点数表示が正しくされるようになった．
+2タイマー（delay, sound）も実装し，CPUの上位にSystemというモジュールを作り，全体を制御することにしました．
+1/60秒で，VSYNCという仮定で，タイマーをカウントダウンしていくようにしました．
+少しコーディングした内容が間違っていたが，それも直して，点数表示が正しくされるようになりました．
 
 2016/10/2
 
-haskell版chip8エミュレータで，PONGを実行している画面です．本日初めて，glossを使ってみました．概念を理解するまでに時間を要しました．現時点では，vramの内容を表示しているだけです．来週は，vramが変更されたら，表示も更新します．
+haskell版chip8エミュレータで，PONGを実行している画面です．
+本日初めて，glossを使ってみました．概念を理解するまでに時間を要しました．
+現時点では，vramの内容を表示しているだけです．
+来週は，vramが変更されたら，表示も更新します．
 
 ![](https://pbs.twimg.com/media/CtvyyNDUsAA_uVP.jpg:large)
 
-こちらは，ghci上で動作している画面です．vramの内容を，asciiアートで表示していたのですが，本日，glossで画面実装してみました．
+こちらは，ghci上で動作している画面です．
+vramの内容を，asciiアートで表示していたのですが，本日，glossで画面実装してみました．
 
 ![](https://pbs.twimg.com/media/Ctv0LmuUAAE9Bh6.jpg)
 
-夜にも気になって，glossを調べていると，Graphics.Gloss.Interface.IO.Game.playIO という関数を発見．これまでのモジュールとのグルーロジックを記述すると，見事に画面が表示されました．キーイベントは未実装なので，それは来週やります．
+夜にも気になって，glossを調べていると，Graphics.Gloss.Interface.IO.Game.playIO という関数を発見しました．
+これまでのモジュールとのグルーロジックを記述すると，見事に画面が表示されました．
+キーイベントは未実装なので，それは来週やります．
 
 2016/10/07
 
-先週は，結構なコードを書いた．
-システム全体の動きを制御するSystem.hsを実装した．
-その上位モジュールとして，MonadChip8.hsも実装した．
-グラフィックモジュールとしては，
+先週は，結構なコードを書きました
+システム全体の動きを制御するSystem.hsを実装しました．
+その上位モジュールとして，MonadChip8.hsも実装しました．
+グラフィックモジュールとしては，glossを選びました．
 
 2016/10/8
 
-haskell版chip-8エミュレータですが，キーイベント処理を実装です．glossを使えば，簡単にできます．これでPONGのパドルが動くようになったので，ほぼ完成です．あとはサウンドだけど，glossにサウンド処理あったかな．ソースは希望があれば公開します．
+haskell版chip-8エミュレータですが，キーイベント処理を実装です．
+glossを使えば，簡単にできます．
+これでPONGのパドルが動くようになったので，ほぼ完成です．
+あとはサウンドだけど，glossにサウンド処理あったかな．
+ソースは希望があれば公開します．
 
 ![](https://pbs.twimg.com/media/CuNWSgPWIAMENu7.jpg)
 
 2016/10/12
 
-今は早めに帰宅できました．haskell版chip8エミュレータに，別のROMイメージを食わせてみたら，結構動きました．これは，VBRIXというブロック崩しのようなゲームです．実は，結構面白いゲームです．
+今は早めに帰宅できました．
+haskell版chip8エミュレータに，別のROMイメージを食わせてみたら，結構動きました．
+これは，VBRIXというブロック崩しのようなゲームです．
+実は，結構面白いゲームです．
 
 ![](https://pbs.twimg.com/media/CukBTrQVIAEDuaj.jpg)
 
 2016/10/15
 
-haskell版chip8エミュレータのソース(https://github.com/jay-kumogata/MonadChip8 …)を公開しました．ライブラリとして，gloss(http://gloss.ouroborus.net/ )が必要です．'With cabal'でインストールして下さい．そして，コンパイル($ ghc MonadChip8.hs)して，実行($ MonadChip8 PONG)します．著作権フリーのROM(http://www.zophar.net/pdroms/chip8/chip-8-games-pack.html …)を利用下さい．現行法では，違法コンテンツを落とすだけで犯罪になりますので，ご注意下さい.
+haskell版chip8エミュレータのソース(https://github.com/jay-kumogata/MonadChip8 …)を公開しました．
+ライブラリとして，gloss(http://gloss.ouroborus.net/ )が必要です．
+'With cabal'に書いてある手順でインストールして下さい．
+そして，コンパイル($ ghc MonadChip8.hs)して，実行($ MonadChip8 PONG)します．
+著作権フリーのROM(http://www.zophar.net/pdroms/chip8/chip-8-games-pack.html …)を利用下さい．
+現行法では，違法コンテンツを落とすだけで犯罪になりますので，ご注意下さい.
 
 [EOF]
