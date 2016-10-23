@@ -112,7 +112,7 @@ haskell版chip8エミュレータのソース(https://github.com/jay-kumogata/Mo
 ライブラリとして，gloss(http://gloss.ouroborus.net/ )が必要です．
 'With cabal'に書いてある手順でインストールして下さい．
 そして，コンパイル($ ghc MonadChip8.hs)して，実行($ MonadChip8 PONG)します．
-著作権フリーのROM(http://www.zophar.net/pdroms/chip8/chip-8-games-pack.html)を利用下さい．
+著作権フリーのROM(http://www.zophar.net/pdroms/chip8/chip-8-games-pack.html )を利用下さい．
 
 2016/10/23
 
