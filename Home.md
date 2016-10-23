@@ -30,29 +30,29 @@ PPUレジスタもそこに含めてしまいます．
 
 chip8エミュレータは，新しい言語を覚えるために書いてみることが多く，2003年にc++，2005年にpythonで書きました．
 ちなみに，chip8は，1977年に開発されたcosmac vipで動く，インタプリタ言語です．
-cf. https://en.wikipedia.org/wiki/COSMAC_VIP
+cf. https://en.wikipedia.org/wiki/CHIP-8
 
 haskell版は，python版コードを見ながら翻訳しました．
-haskellで同じものを書いてみた感想としては，
+haskellで同じものを書いてみた感想としては，以下6点です．
 
-1. pythonでのオブジェクト指向的な記述は，haskellでもmodule構造を使うことで実現できる
-2. エミュレータ独特のビット操作は，Data.BitsやData.Wordで実現できる
-3. pythonのfor文は，リスト内包記法 [(x,y)| ...]と，末尾再帰で同じことができる
-4. do文を使えば，pythonの逐次処理も実現できる
-5. ただ，haskellは，型チェックが厳しく，生産性は高くない．雰囲気で動いてくれればいいコードには向かない
- * 昔のgccとかだと，警告レベルを上げられたが，ghcの場合，型チェックを下げることができるといいかもしれない
-6. haskellは書く人を選ぶ言語だと思う
+1. pythonでのオブジェクト指向的な記述は，haskellでもデータ抽象型を使うことで実現できます．
+2. エミュレータ独特のビット操作は，Data.BitsやData.Wordで実現できます．
+3. pythonのfor文は，リスト内包記法 [(x,y)| ...]と，末尾再帰で同じことができます．
+4. do文を使えば，pythonの逐次処理も実現できます．
+5. ただ，haskellは，型チェックが厳しく，生産性は高くないです．雰囲気で動いてくれればいいコードには向かないです．
+ * 昔のgccとかだと，警告レベルを上げられましたが，，ghcの場合，型チェックを下げられるとよいかもしれません．
+6. haskellは書く人を選ぶ言語だと思います．
 
 2016/9/26
 
-emacsで，haskell-modeを使えるようにする方法　
+emacsで，haskell-modeを使えるようにする方法です．
 
-1. melpa stable (https://melpa.org/#/haskell-mode )で，パッケージを"download"する．
-2. haskell-mode-nn.tarみたいのを何処かに保存する．
-3. emacsを管理者権限で起動する（右クリック）．
-4. M-x package-install-fileで，さっきのファイル(haskell-mode-nn.tar)を指定する．
-5. 勝手にインストールされる．
-6. haskell-modeが使えるようになる（はず）．
+1. melpa stable (https://melpa.org/#/haskell-mode )で，パッケージを"download"します．
+2. haskell-mode-nn.tarみたいのを何処かに保存します．
+3. emacsを管理者権限で起動します（右クリック）．
+4. M-x package-install-fileで，さっきのファイル(haskell-mode-nn.tar)を指定します．
+5. 勝手にインストールされます．
+6. haskell-modeが使えるようになります．
 
 2016/10/01
 
@@ -112,7 +112,12 @@ haskell版chip8エミュレータのソース(https://github.com/jay-kumogata/Mo
 ライブラリとして，gloss(http://gloss.ouroborus.net/ )が必要です．
 'With cabal'に書いてある手順でインストールして下さい．
 そして，コンパイル($ ghc MonadChip8.hs)して，実行($ MonadChip8 PONG)します．
-著作権フリーのROM(http://www.zophar.net/pdroms/chip8/chip-8-games-pack.html …)を利用下さい．
-現行法では，違法コンテンツを落とすだけで犯罪になりますので，ご注意下さい.
+著作権フリーのROM(http://www.zophar.net/pdroms/chip8/chip-8-games-pack.html)を利用下さい．
+
+2016/10/23
+
+wikiに記載したことを修正しました．
+文体をですます調に変えて，多数存在した誤りを修正しました．
+実現可能性については，ほぼ検証できたので，ひとまずは開発終了です．
 
 [EOF]
