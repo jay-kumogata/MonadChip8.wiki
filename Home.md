@@ -108,7 +108,7 @@ haskell版chip8エミュレータに，別のROMイメージを食わせてみ�
 
 2016/10/15
 
-haskell版chip8エミュレータのソース(https://github.com/jay-kumogata/MonadChip8 …)を公開しました．
+haskell版chip8エミュレータのソース(https://github.com/jay-kumogata/MonadChip8)を公開しました．
 ライブラリとして，gloss(http://gloss.ouroborus.net/ )が必要です．
 'With cabal'に書いてある手順でインストールして下さい．
 そして，コンパイル($ ghc MonadChip8.hs)して，実行($ MonadChip8 PONG)します．
