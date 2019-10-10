@@ -40,17 +40,17 @@ haskellで同じものを書いてみた感想としては，以下6点です．
 3. pythonのfor文は，リスト内包記法 [(x,y)| ...]と，末尾再帰で同じことができます．
 4. do文を使えば，pythonの逐次処理も実現できます．
 5. ただ，haskellは，型チェックが厳しく，生産性は高くないです．雰囲気で動いてくれればいいコードには向かないです．
- - 昔のgccとかだと，警告レベルを上げられましたが，ghcの場合，型チェックを下げられるとよいかもしれません．
+    - 昔のgccとかだと，警告レベルを上げられましたが，ghcの場合，型チェックを下げられるとよいかもしれません．
 6. haskellは書く人を選ぶ言語だと思います．
 
 ### 2016-9-26
 
 emacsで，haskell-modeを使えるようにする方法です．
 
-1. melpa stable (https://melpa.org/#/haskell-mode )で，パッケージを"download"します．
+1. melpa stable( https://melpa.org/#/haskell-mode )で，パッケージを"download"します．
 2. haskell-mode-nn.tarみたいのを何処かに保存します．
 3. emacsを管理者権限で起動します（右クリック）．
-4. M-x package-install-fileで，さっきのファイル(haskell-mode-nn.tar)を指定します．
+4. M-x package-install-fileで，さっきのファイル( haskell-mode-nn.tar )を指定します．
 5. 勝手にインストールされます．
 6. haskell-modeが使えるようになります．
 
@@ -108,11 +108,11 @@ haskell版chip8エミュレータに，別のROMイメージを食わせてみ�
 
 ### 2016-10-15
 
-haskell版chip8エミュレータのソース(https://github.com/jay-kumogata/MonadChip8)を公開しました．
-ライブラリとして，gloss(http://gloss.ouroborus.net/ )が必要です．
+haskell版chip8エミュレータのソース( https://github.com/jay-kumogata/MonadChip8 )を公開しました．
+ライブラリとして，gloss( http://gloss.ouroborus.net/ )が必要です．
 'With cabal'に書いてある手順でインストールして下さい．
-そして，コンパイル($ ghc MonadChip8.hs)して，実行($ MonadChip8 PONG)します．
-著作権フリーのROM(http://www.zophar.net/pdroms/chip8/chip-8-games-pack.html )を利用下さい．
+そして，コンパイル( $ ghc MonadChip8.hs )して，実行( $ MonadChip8 PONG )します．
+著作権フリーのROM( http://www.zophar.net/pdroms/chip8/chip-8-games-pack.html )を利用下さい．
 
 ### 2016-10-23
 
@@ -122,6 +122,6 @@ wikiに記載したことを修正しました．
 
 ### 2019-09-27
 
-スクリーンショットを上げました．
+スクリーンショットを上げました．さらに，markdownでの記載を修正しました．
 
 [EOF]
