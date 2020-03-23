@@ -29,8 +29,7 @@ PPUレジスタもそこに含めてしまいます．
 記録によると，2010年末から2011年始，2012年2月，2015年6月にマイブームが来てるみたいです．
 
 chip8エミュレータは，新しい言語を覚えるために書いてみることが多く，2003年にc++，2005年にpythonで書きました．
-ちなみに，chip8は，1977年に開発されたcosmac vipで動く，インタプリタ言語です．
-cf. https://en.wikipedia.org/wiki/CHIP-8
+ちなみに，[chip8](https://en.wikipedia.org/wiki/CHIP-8)は，1977年に開発されたcosmac vipで動く，インタプリタ言語です．
 
 haskell版は，python版コードを見ながら翻訳しました．
 haskellで同じものを書いてみた感想としては，以下6点です．
@@ -47,7 +46,7 @@ haskellで同じものを書いてみた感想としては，以下6点です．
 
 emacsで，haskell-modeを使えるようにする方法です．
 
-1. melpa stable（https://melpa.org/#/haskell-mode ）で，パッケージを"download"します．
+1. [melpa stable](https://melpa.org/#/haskell-mode)で，パッケージを"download"します．
 2. haskell-mode-nn.tarみたいのを何処かに保存します．
 3. emacsを管理者権限で起動します（右クリック）．
 4. M-x package-install-fileで，さっきのファイル（haskell-mode-nn.tar）を指定します．
@@ -108,11 +107,11 @@ haskell版chip8エミュレータに，別のROMイメージを食わせてみ�
 
 ### 2016-10-15
 
-haskell版chip8エミュレータのソース（https://github.com/jay-kumogata/MonadChip8 ）を公開しました．
-ライブラリとして，gloss（http://gloss.ouroborus.net/ ）が必要です．
+haskell版chip8エミュレータの[ソース](https://github.com/jay-kumogata/MonadChip8)を公開しました．
+ライブラリとして，[gloss](http://gloss.ouroborus.net/)が必要です．
 'With cabal'に書いてある手順でインストールして下さい．
-そして，コンパイル（$ ghc MonadChip8.hs）して，実行（$ MonadChip8 PONG）します．
-著作権フリーのROM（http://www.zophar.net/pdroms/chip8/chip-8-games-pack.html ）を利用下さい．
+そして，コンパイル($ ghc MonadChip8.hs)して，実行($ MonadChip8 PONG)します．
+著作権フリーの[ROM](http://www.zophar.net/pdroms/chip8/chip-8-games-pack.html)を利用下さい．
 
 ### 2016-10-23
 
@@ -123,3 +122,7 @@ wikiに記載したことを修正しました．
 ### 2019-09-27
 
 スクリーンショットを上げました．さらに，markdownでの記載を修正しました．
+
+### 2020-03-23
+
+さらに，markdownでの記載を修正しました．
