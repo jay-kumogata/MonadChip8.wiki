@@ -35,23 +35,23 @@ haskell版は，python版コードを見ながら翻訳しました．
 haskellで同じものを書いてみた感想としては，以下6点です．
 
 1. pythonでのオブジェクト指向的な記述は，haskellでもデータ抽象型を使うことで実現できます．
-2. エミュレータ独特のビット操作は，Data.BitsやData.Wordで実現できます．
-3. pythonのfor文は，リスト内包記法 [(x,y)| ...]と，末尾再帰で同じことができます．
-4. do文を使えば，pythonの逐次処理も実現できます．
-5. ただ，haskellは，型チェックが厳しく，生産性は高くないです．雰囲気で動いてくれればいいコードには向かないです．
+1. エミュレータ独特のビット操作は，Data.BitsやData.Wordで実現できます．
+1. pythonのfor文は，リスト内包記法 [(x,y)| ...]と，末尾再帰で同じことができます．
+1. do文を使えば，pythonの逐次処理も実現できます．
+1. ただ，haskellは，型チェックが厳しく，生産性は高くないです．雰囲気で動いてくれればいいコードには向かないです．
     - 昔のgccとかだと，警告レベルを上げられましたが，ghcの場合，型チェックを下げられるとよいかもしれません．
-6. haskellは書く人を選ぶ言語だと思います．
+1. haskellは書く人を選ぶ言語だと思います．
 
 ### 2016-9-26
 
 emacsで，haskell-modeを使えるようにする方法です．
 
 1. [melpa stable](https://melpa.org/#/haskell-mode)で，パッケージを"download"します．
-2. haskell-mode-nn.tarみたいのを何処かに保存します．
-3. emacsを管理者権限で起動します（右クリック）．
-4. M-x package-install-fileで，さっきのファイル（haskell-mode-nn.tar）を指定します．
-5. 勝手にインストールされます．
-6. haskell-modeが使えるようになります．
+1. haskell-mode-nn.tarみたいのを何処かに保存します．
+1. emacsを管理者権限で起動します（右クリック）．
+1. M-x package-install-fileで，さっきのファイル（haskell-mode-nn.tar）を指定します．
+1. 勝手にインストールされます．
+1. haskell-modeが使えるようになります．
 
 ### 2016-10-01
 
@@ -68,12 +68,8 @@ haskell版chip8エミュレータで，PONGを実行している画面です．
 現時点では，vramの内容を表示しているだけです．
 来週は，vramが変更されたら，表示も更新します．
 
-![](https://pbs.twimg.com/media/CtvyyNDUsAA_uVP.jpg:large)
-
 こちらは，ghci上で動作している画面です．
 vramの内容を，asciiアートで表示していたのですが，本日，glossで画面実装してみました．
-
-![](https://pbs.twimg.com/media/Ctv0LmuUAAE9Bh6.jpg)
 
 夜にも気になって，glossを調べていると，Graphics.Gloss.Interface.IO.Game.playIO という関数を発見しました．
 これまでのモジュールとのグルーロジックを記述すると，見事に画面が表示されました．
@@ -94,7 +90,7 @@ glossを使えば，簡単にできます．
 あとはサウンドだけど，glossにサウンド処理あったかな．
 ソースは希望があれば公開します．
 
-![](https://pbs.twimg.com/media/CuNWSgPWIAMENu7.jpg)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/PONG2.png)
 
 ### 2016-10-12
 
@@ -103,7 +99,7 @@ haskell版chip8エミュレータに，別のROMイメージを食わせてみ�
 これは，VBRIXというブロック崩しのようなゲームです．
 実は，結構面白いゲームです．
 
-![](https://pbs.twimg.com/media/CukBTrQVIAEDuaj.jpg)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/VBRIX.png)
 
 ### 2016-10-15
 
@@ -126,3 +122,8 @@ wikiに記載したことを修正しました．
 ### 2020-03-23
 
 さらに，markdownでの記載を修正しました．
+
+### 2021-04-04
+
+パッケージングシステムstackに移行しました．
+octoで作ったオリジナルゲームamabieを動作させました．
