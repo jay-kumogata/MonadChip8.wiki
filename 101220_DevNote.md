@@ -115,6 +115,19 @@ wikiに記載したことを修正しました．
 文体をですます調に変えて，多数存在した誤りを修正しました．
 実現可能性については，ほぼ検証できたので，ひとまずは開発終了です．
 
+### 2017-11-23
+
+1年ぐらい前にHaskellで作ってたCHIP8エミュレータのスクリーンショット。なんか一昔前のLEDマトリックスパネルみたいな感じ。
+
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/BRIX.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/TETRIS.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/SYZYGY.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/15PUZZLE.png)
+
+### 2018-09-14
+
+haskell版chip8エミュレータの[ソース](https://github.com/jay-kumogata/MonadChip8)を公開してます．ライブラリとして，[gloss](http://gloss.ouroborus.net)が必要です．'With cabal'でインストールして下さい．そして，コンパイル($ ghc MonadChip8.hs)して，実行($ MonadChip8 PONG)します．
+
 ### 2019-09-27
 
 スクリーンショットを上げました．さらに，markdownでの記載を修正しました．
@@ -122,6 +135,26 @@ wikiに記載したことを修正しました．
 ### 2020-03-23
 
 さらに，markdownでの記載を修正しました．
+
+### 2021-03-27
+
+stack環境に移行しました。
+
+	> stack setup
+	> stack install random
+	> stack install gloss
+	> stack ghc MonadChip8.hs
+	> ./MonadChip8 PONG
+
+windows環境の場合、下記手順が必要です。
+cf. https://stackoverflow.com/questions/42072958/haskell-with-opengl-unknown-glut-entry-glutinit
+
+自作ゲームも多少調節したら動くようになりました。
+
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/AMABIE01.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/AMABIE03.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/AMABIE04.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/AMABIE07.png)
 
 ### 2021-04-04
 
