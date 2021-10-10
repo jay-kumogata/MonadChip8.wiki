@@ -143,4 +143,10 @@ GHC6.10.1は，各HEC毎に，私的なスパークプールを持っていま�
 訳注: [サンク(Thunk)](http://www.haskell.org/haskellwiki/Thunk)というのは，まだ評価されていない値のことです．
 Haskellは，遅延評価するので，サンクを評価しなければらないようになるまで，評価しません．
 
+### 2021-10-10
+
+10年以上前に，[Twitter](https://twitter.com/jay_kumogata)につぶやいた内容が発見されたので，[Wiki](https://github.com/jay-kumogata/MonadChip8/wiki/100225_HaskellNote)に転載しました．
+当時は，CPUのマルチコア化が流行しており，どの言語で扱うといいかを調査していました．
+その後は，NVIDIA社のGPUが覇権を握り，Pythonから専用ライブラリを利用することが主流になりました．
+
 以上
