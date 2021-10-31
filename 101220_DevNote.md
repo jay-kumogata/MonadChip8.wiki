@@ -16,6 +16,9 @@ PPUレジスタもそこに含めてしまいます．
 性懲りもなく，また作り始めました．
 次は，データを読み込む処理を書くつもりです．
 
+_(2021-10-31) 2013年7月から2016年6月までは，「閑職」から「重職」になり，コードが書けませんでした．_
+_2013年6月には，drawspriteのルーチンを実装していた記憶があるのですが，コードを紛失したため，再実装しています．_
+
 ### 2016-9-24
 
 本日，2013年6月に書いた，drawspriteのルーチンを再度実装しました．
@@ -26,7 +29,7 @@ PPUレジスタもそこに含めてしまいます．
 ### 2016-9-25
 
 2010年12月20日からhaskellで書いていたchip8のエミュレータが，やっと画面を表示するようになりました．
-記録によると，2010年末から2011年始，2012年2月，2015年6月にマイブームが来てるみたいです．
+記録によると，2010年末から2011年始，2012年2月，2013年6月にマイブームが来てるみたいです．
 
 chip8エミュレータは，新しい言語を覚えるために書いてみることが多く，2003年にc++，2005年にpythonで書きました．
 ちなみに，[chip8](https://en.wikipedia.org/wiki/CHIP-8)は，1977年に開発されたcosmac vipで動く，インタプリタ言語です．
@@ -68,6 +71,8 @@ haskell版chip8エミュレータで，PONGを実行している画面です．
 現時点では，vramの内容を表示しているだけです．
 来週は，vramが変更されたら，表示も更新します．
 
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/PONG2.png)
+
 こちらは，ghci上で動作している画面です．
 vramの内容を，asciiアートで表示していたのですが，本日，glossで画面実装してみました．
 
@@ -89,8 +94,6 @@ glossを使えば，簡単にできます．
 これでPONGのパドルが動くようになったので，ほぼ完成です．
 あとはサウンドだけど，glossにサウンド処理あったかな．
 ソースは希望があれば公開します．
-
-![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/PONG2.png)
 
 ### 2016-10-12
 
@@ -123,6 +126,9 @@ wikiに記載したことを修正しました．
 ![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/TETRIS.png)
 ![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/SYZYGY.png)
 ![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/15PUZZLE.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/.png)
+
 
 ### 2018-09-14
 
