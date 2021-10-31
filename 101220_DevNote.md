@@ -120,15 +120,12 @@ wikiに記載したことを修正しました．
 
 ### 2017-11-23
 
-1年ぐらい前にHaskellで作ってたCHIP8エミュレータのスクリーンショット。なんか一昔前のLEDマトリックスパネルみたいな感じ。
+1年ぐらい前にHaskellで作ってたCHIP8エミュレータのスクリーンショット．なんか一昔前のLEDマトリックスパネルみたいな感じ．
 
 ![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/BRIX.png)
 ![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/TETRIS.png)
 ![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/SYZYGY.png)
 ![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/15PUZZLE.png)
-![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/.png)
-![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/.png)
-
 
 ### 2018-09-14
 
@@ -138,13 +135,25 @@ haskell版chip8エミュレータの[ソース](https://github.com/jay-kumogata/
 
 スクリーンショットを上げました．さらに，markdownでの記載を修正しました．
 
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/HIDDEN.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/MAZE.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/MERLIN.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/MISSLE.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/TANK.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/TICTAC.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/VERS.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/UFO.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/WIPEOUT.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/PUZZLE.png)
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/INVADERS.png)
+
 ### 2020-03-23
 
 さらに，markdownでの記載を修正しました．
 
 ### 2021-03-27
 
-stack環境に移行しました。
+stack環境に移行しました．
 
 	> stack setup
 	> stack install random
@@ -152,10 +161,10 @@ stack環境に移行しました。
 	> stack ghc MonadChip8.hs
 	> ./MonadChip8 PONG
 
-windows環境の場合、下記手順が必要です。
+windows環境の場合，下記手順が必要です．
 cf. https://stackoverflow.com/questions/42072958/haskell-with-opengl-unknown-glut-entry-glutinit
 
-自作ゲームも多少調節したら動くようになりました。
+自作ゲームも多少調節したら動くようになりました．
 
 ![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/AMABIE01.png)
 ![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/AMABIE03.png)
