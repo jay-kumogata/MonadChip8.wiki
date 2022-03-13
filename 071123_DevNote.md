@@ -201,3 +201,11 @@ cf. https://stackoverflow.com/questions/42072958/haskell-with-opengl-unknown-glu
 
 パッケージングシステムstackに移行しました．
 octoで作ったオリジナルゲームamabieを動作させました．
+
+### 2022-01-08
+
+Chip8命令のテストコードをOcto記法で実装した方がいらっしゃるようで，MonadChip8でも動かしてみました．すべてOKでした👏👏👏． #Chip8 #Octo #Haskell cf. https://github.com/corax89/chip8-test-rom
+
+![](https://github.com/jay-kumogata/MonadChip8/blob/master/screenshots/test_opcode.png)
+
+以上
